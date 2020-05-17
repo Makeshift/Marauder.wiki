@@ -61,11 +61,11 @@ Creating a group is an easy way to add permissions to a large group of service a
 |----------------|--------------|
 | Name           | Marauders    |
 | Description    | <Blank>      |
-| Group email    | marauders    |
+| Group email    | marauders *(It will automatically add your domain after it)*    |
 | Group owner(s) | <Your email> |
 |                |              |
 
-* **Make a note of the group email address!** You will need it in the next step.
+* **Make a note of the group email address!** You will need it in the next step in the format `marauders@<your_domain.tld>`.
 * Click 'Next'
 * Enter the following information:
 
@@ -86,25 +86,38 @@ Creating a group is an easy way to add permissions to a large group of service a
 Service accounts are used to access our Google Drives on behalf of a user. Marauder includes a container that assists with the job of creating a project and service accounts for you. It's configurable, but to get started quickly, the defaults are fine.
 
 * Obtain the group email address from the previous step
-* Run the following command:
+* Run the following command, replacing the email with the one from above:
 ```
-export GROUP_EMAIL=<group email address from previous step>
-./init-gdrive.sh
+GROUP_EMAIL=marauders@<your-domain.tld> setup/init-gcloud.sh
 ```
 * A docker container will download and start. Read what the script will do and type `y` to continue. You will be told to go to a link in your browser and log in. Click 'Allow', then enter the verification code into your terminal. Wait for the container to exit.
 
 At this point, the script will have made 100 service accounts for you, plus a `.csv` file containing the groups. This can be confirmed by checking the `service_accounts` folder.
 
-## Adding Service Accounts to the Group
+## Adding Service Accounts to the Group ([#8](../../issues/8))
 
-* Click 'Add members to Marauders'
+* Log in to the [Google Admin](https://admin.google.com/) console.
+* Click on 'Groups'
+* Hover over the 'Marauders' group and click 'Manage members' on the right hand side
 * Hover over the big '+' symbol and click the 'Bulk upload members' button that appears beneath it
 * Click 'Attach CSV'
-* Choose the CSV created by the init container, `service_accounts/marauder-<id>.csv`. You may need to copy it from your host to your local machine if they aren't the same.
+* Choose the CSV created by the init container, `service_accounts/marauder-<id>.csv`. You may need to copy it from your host to your local machine.
+* Click "Upload"
+
+You'll be able to see the progress at the top right. Once finished, you'll be able to refresh the page and see the new members in the list.
 
 ## Creating Team Drives
 
 * Go to [Google Drive](https://drive.google.com/)
 * On the left hand menu, expand the 'Shared drives' section
 * Right click and create a new shared drive. Name it whatever you like.
-* Click on the newly created team drive, and take note of the folder ID in the URL. It will look something like this: _https://drive.google.com/drive/u/1/folders/**0foobargFoobarfooA**_.
+* Click on the newly created team drive, and take note of the folder ID in the URL. It will look something like this: _https://drive.google.com/drive/u/1/folders/**0foobargFoobarfooA**_. This is your **team drive ID**.
+* Right click in an empty space in the drive and select `New folder`. Name the folder `encrypted` ([#7](../../issues/7))
+* At the top left under the name of the drive it will say `1 person - Add members`. Click 'Add members'.
+* Add the group email `marauders@<your-domain.tld>`
+
+You can repeat this step as many times as you like. Each team drive can handle 400,000 files. I advise having 2-3, or more if you have a large collection. Keep a note of the team drive IDs.
+
+## Next
+
+At this point you have finished setting up the Google services, and can move onto the next step: [Configuring Marauder](Getting-Started:-2.-Configuring-Marauder.md).

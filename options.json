@@ -7,7 +7,25 @@
   "rules": {
     "exclude": [],
     "order": [
-      "Home.md"
+      "Home.md",
+      "Getting-Started.md",
+      "Getting-Started:-1.-Google-Services.md",
+      "Getting-Started:-2.-Configuring-Marauder.md",
+      "Getting-Started:-3.-Starting-the-Stack.md",
+      "Service-Configuration.md",
+      "Service-Configuration:-Nzbhydra2.md",
+      "Service-Configuration:-Sabnzbd.md",
+      "Service-Configuration:-Radarr.md",
+      "Service-Configuration:-Sonarr.md",
+      "Service-Configuration:-Traktarr.md",
+      "Service-Configuration:-Medusa.md",
+      "Service-Configuration:-Bazarr.md",
+      "Service-Configuration:-Lazylibrarian.md",
+      "Service-Configuration:-Mylar.md",
+      "Service-Configuration:-Plex.md",
+      "Maintenance.md",
+      "Backing-Up-and-Moving.md",
+      "Debugging.md"
     ]
   },
   "separator": ":-",
