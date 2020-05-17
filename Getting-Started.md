@@ -5,4 +5,4 @@ To follow this 'Getting Started', you will need:
 - A [GSuite](https://gsuite.google.com/) account (Preferably with unlimited Google Drive space). Note that an unlimited Google Drive account you bought on eBay will **not** work for this. You **will** need administrator access to GSuite. I may provide a guide that doesn't require this in future, if requested, but you will be limited to 750GB/day upload and a maximum of 400,000 files.
 
 
-After you've obtained the above, click [here](Getting-Started:-1.-Google-Services.md).
+After you've obtained the above, click [here](Getting-Started%3A-1.-Google-Services).
