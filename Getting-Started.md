@@ -1,5 +1,3 @@
-# These wiki pages are still under construction and may not work!
-
 ### Pre-Setup
 
 To follow this 'Getting Started', you will need:

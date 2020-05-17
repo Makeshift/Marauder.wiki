@@ -5,23 +5,23 @@ Services with the ![download stack](https://github.com/Makeshift/Marauder/blob/m
 
 Services with the ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) icon are part of the 'Watcher' stack.
 
-[NZBHydra2](Service-Configuration:-Nzbhydra2.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Sabnzbd](Service-Configuration:-Sabnzbd.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-<!--[Transmission](Service-Configuration:-Transmission.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
-<!--[Jackett](Service-Configuration:-Jackett.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
-[Radarr](Service-Configuration:-Radarr.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Sonarr](Service-Configuration:-Sonarr.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Traktarr](Service-Configuration:-Traktarr.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Medusa](Service-Configuration:-Medusa.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Headphones](Service-Configuration:-Headphones.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[LazyLibrarian](Service-Configuration:-Lazylibrarian.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Mylar](Service-Configuration:-Mylar.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-[Bazarr](Service-Configuration:-Bazarr.md) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-<!--[Telegram Bots](Service-Configuration:-Telegram-Bots.md)-->
-[Plex](Service-Configuration:-Plex.md) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
-<!--[Advanced Plex Modifications](Service-Configuration:-Advanced-Plex-Modifications)-->
-<!--[Tautulli](Service-Configuration:-Tautulli.md) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
-[Ombi](Service-Configuration:-Ombi.md) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)-->
+- [NZBHydra2](Service-Configuration%3A-Nzbhydra2) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Sabnzbd](Service-Configuration%3A-Sabnzbd) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+<!--- [Transmission](Service-Configuration%3A-Transmission) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
+<!--- [Jackett](Service-Configuration%3A-Jackett) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
+- [Radarr](Service-Configuration%3A-Radarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Sonarr](Service-Configuration%3A-Sonarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Traktarr](Service-Configuration%3A-Traktarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Medusa](Service-Configuration%3A-Medusa) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Headphones](Service-Configuration%3A-Headphones) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [LazyLibrarian](Service-Configuration%3A-Lazylibrarian) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Mylar](Service-Configuration%3A-Mylar) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Bazarr](Service-Configuration%3A-Bazarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+<!--- [Telegram Bots](Service-Configuration%3A-Telegram-Bots)-->
+- [Plex](Service-Configuration%3A-Plex) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
+<!--- [Advanced Plex Modifications](Service-Configuration%3A-Advanced-Plex-Modifications)-->
+<!--- [Tautulli](Service-Configuration%3A-Tautulli) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
+- [Ombi](Service-Configuration%3A-Ombi) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)-->
 
 ## Service Port Matrix
 

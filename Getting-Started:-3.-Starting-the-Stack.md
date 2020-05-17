@@ -52,4 +52,4 @@ The progress bar is a bit fake, but if you know approximately how large your col
 
 ## Next
 
-You can now move on to the [Service Configuration](Service-Configuration.md). section, which will show you how to configure each service in the stack.
+You can now move on to the [Service Configuration](Service-Configuration). section, which will show you how to configure each service in the stack.

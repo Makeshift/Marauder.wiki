@@ -39,7 +39,7 @@ This is the top level encrypted folder. It should be `encrypted`.
 
 ### rclone_team_drive_ids
 
-This is a list of space-separated team drive IDs that you should have noted down when doing [part 1](Getting-Started:-1.-Google-Services.md).
+This is a list of space-separated team drive IDs that you should have noted down when doing [part 1](Getting-Started%3A-1.-Google-Services).
 
 ## Done!
 
@@ -56,4 +56,4 @@ rclone_team_drive_ids=0Afoobzlzsasfaf9PVA 0Abarbaroow9fooPVA 0ff-b1hhfNoXboo9PVA
 
 ## Next
 
-You can now move on to the next step, [Starting the Stack](Getting-Started:-3.-Starting-the-Stack.md).
+You can now move on to the next step, [Starting the Stack](Getting-Started%3A-3.-Starting-the-Stack).

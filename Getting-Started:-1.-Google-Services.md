@@ -1,5 +1,3 @@
-# These wiki pages are still under construction and may not work!
-
 # Team Drives
 This project works explicitly with multiple team drives to get around the 750GB/day upload limit and 400,000 files-per-team-drive limit. This may not be a concern for some, but to keep the complication to a minimum, team drives are currently the only supported type of Google Drive.
 
@@ -78,7 +76,6 @@ Creating a group is an easy way to add permissions to a large group of service a
 | **Membership Settings**    |                    |                |               |                     |          |
 | Manage Members             |          ✔         |                |               |                     |          |
 | **Who can join the group** | Only invited users |                |               |                     |          |
-|                            |                    |                |               |                     |          |
 
 * Click 'Next'
 
@@ -94,7 +91,7 @@ GROUP_EMAIL=marauders@<your-domain.tld> setup/init-gcloud.sh
 
 At this point, the script will have made 100 service accounts for you, plus a `.csv` file containing the groups. This can be confirmed by checking the `service_accounts` folder.
 
-## Adding Service Accounts to the Group ([#8](../../issues/8))
+## Adding Service Accounts to the Group ([#8](../issues/8))
 
 * Log in to the [Google Admin](https://admin.google.com/) console.
 * Click on 'Groups'
@@ -111,8 +108,8 @@ You'll be able to see the progress at the top right. Once finished, you'll be ab
 * Go to [Google Drive](https://drive.google.com/)
 * On the left hand menu, expand the 'Shared drives' section
 * Right click and create a new shared drive. Name it whatever you like.
-* Click on the newly created team drive, and take note of the folder ID in the URL. It will look something like this: _https://drive.google.com/drive/u/1/folders/**0foobargFoobarfooA**_. This is your **team drive ID**.
-* Right click in an empty space in the drive and select `New folder`. Name the folder `encrypted` ([#7](../../issues/7))
+* Click on the newly created team drive, and take note of the folder ID in the URL. It will look something like this: https://drive.google.com/drive/u/1/folders/**0foobargFoobarfooA**. This is your **team drive ID**.
+* Right click in an empty space in the drive and select `New folder`. Name the folder `encrypted` ([#7](../issues/7))
 * At the top left under the name of the drive it will say `1 person - Add members`. Click 'Add members'.
 * Add the group email `marauders@<your-domain.tld>`
 
@@ -120,4 +117,4 @@ You can repeat this step as many times as you like. Each team drive can handle 4
 
 ## Next
 
-At this point you have finished setting up the Google services, and can move onto the next step: [Configuring Marauder](Getting-Started:-2.-Configuring-Marauder.md).
+At this point you have finished setting up the Google services, and can move onto the next step: [Configuring Marauder](Getting-Started%3A-1.-Google-Services).
