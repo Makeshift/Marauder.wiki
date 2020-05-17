@@ -4,6 +4,15 @@ Marauder uses a `.env` environment variable file to configure Rclone. This secti
 
 By default, Marauder will use Rclone's `crypt` mount to encrypt all files (and their filenames) on the Team Drive. If you wish to change this behaviour you can edit the `rclone_conf/rclone_multi_template` file, but the defaults do work.
 
+## Dedicating service accounts to Rclone Mounts
+
+We need to dedicate a service account to each of the mounts, so we simply rename a couple of our service accounts for that job.
+
+```bash
+sudo mv service_accounts/marauder1-*.json service_accounts/rclone_mount_download.json
+sudo mv service_accounts/marauder2-*.json service_accounts/rclone_mount_plex.json
+```
+
 ## rclone.env
 
 * Make a copy of the template file
