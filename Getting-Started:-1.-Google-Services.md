@@ -117,4 +117,4 @@ You can repeat this step as many times as you like. Each team drive can handle 4
 
 ## Next
 
-At this point you have finished setting up the Google services, and can move onto the next step: [Configuring Marauder](Getting-Started%3A-1.-Google-Services).
+At this point you have finished setting up the Google services, and can move onto the next step: [Configuring Marauder](Getting-Started%3A-2.-Configuring-Marauder).

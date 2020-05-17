@@ -1,5 +1,3 @@
-# These wiki pages are still under construction and may not work!
-
 # Configuring Marauder
 
 Marauder uses a `.env` environment variable file to configure Rclone. This section will walk you through obtaining those.
