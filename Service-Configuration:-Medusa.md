@@ -19,7 +19,11 @@ Medusa is another TV series downloader, but happens to be slightly better at ani
 | --------------                          | ----------------------------------------------------- | 
 | **Episode Search**                      |                                                       |
 | Forced Backlog Search day(s)            | 7300                                                  |
-| Backlog Search Interval                 | 10080
+| Backlog Search Interval                 | 10080 |
+| Use Failed Downloads | True |
+| Delete Failed | True |
+| Cache Trimming | True |
+|Cache Retention | 1 |
 | **NZB Search**                          |                                                       |  
 | Search NZBs                             | True                                                  |  
 | Send .nzb files to                      | SABnzbd                                               |  
