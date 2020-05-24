@@ -27,6 +27,8 @@ Medusa is another TV series downloader, but happens to be slightly better at ani
 | Sabnzbd API key                         | The API key you saved from the SABnzbd section        |  
 | Use SABnzbd category                    | medusa                                                |  
 | Use sabnzbd category (backlog episodes) | medusa                                                |  
+| Use SABnzbd category for anime                    | medusa                                                |  
+| Use SABnzbd category for anime (backlog episodes) | medusa                                                |  
 
 _In the `Torrent Search` tab_
 
