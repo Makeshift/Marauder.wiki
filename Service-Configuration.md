@@ -41,5 +41,8 @@ There's a lot of services included in these stacks. If you need to configure fir
 | bazarr            | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 6767  |  
 | rclone            | Remote Control API | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 5573  |  
 | plex              | Web UI             | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 32400 |  
+| WebTools              | WebTools Plugin for Plex (Optional) **\***             | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 32400 |  
 | sqlite-web_radarr | Web UI             | `edit-dbs.yml`       | Debug                                                  | 8082  |  
 | sqlite-web_sonarr | Web UI             | `edit-dbs.yml`       | Debug                                                  | 8083  |  
+
+**\***: WebTools is not installed by default. See [Advanced Plex](Advanced%3A-Plex) for details.
