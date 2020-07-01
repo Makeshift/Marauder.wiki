@@ -9,10 +9,15 @@ Headphones is an automatic music downloader.
 | Setting Name          | Value                                                 |  
 | --------------        | ----------------------------------------------------- |  
 | **Usenet**              |                                                       |  
+| (Radio Button) | Sabnzbd |
 | SABnzbd Host                      | `localhost:8080`                                      |  
 | Sabnzbd API key                         | The API key you saved from the SABnzbd section        |  
 | SABnzbd category                    | headphones                                                 |  
 | Music Download Directory | `/shared/merged/downloads/sabnzbd/headphones` |
+| **Torrents** ||
+| (Radio Button) | Transmission |
+| Transmission Host | http://localhost:9091 |
+| Music Download Directory | `/shared/merged/downloads/transmission/headphones` |
 
 - Click 'Save Changes' at the bottom left
 
@@ -24,6 +29,8 @@ Headphones is an automatic music downloader.
 | Custom Newznab Providers | Ticked                                                |  
 | Newznab Host             | `http://localhost:5076`                               |  
 | Newznab API              | The key you noted down in the NZBHydra section        |  
+| **Torrents** ||
+| (Tick) Jackett/Torznab Providers | Enter each provider configured in Jackett |
 
 **In the `Quality & Post Processing` tab**
 

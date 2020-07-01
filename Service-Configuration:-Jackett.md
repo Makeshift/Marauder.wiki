@@ -1,0 +1,1 @@
+Pretty self explanatory. Add torrent providers, copy URLs into program, woo!

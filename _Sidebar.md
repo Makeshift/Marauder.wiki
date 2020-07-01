@@ -15,7 +15,11 @@
     * [Mylar](./Service-Configuration%3A-Mylar)
     * [Plex](./Service-Configuration%3A-Plex)
     * [Headphones](./Service-Configuration%3A-Headphones)
+    * [Jackett](./Service-Configuration%3A-Jackett)
+    * [Transmission](./Service-Configuration%3A-Transmission)
   * [Maintenance](./Maintenance)
   * [Backing Up and Moving](./Backing-Up-and-Moving)
   * [Debugging](./Debugging)
+  * [Advanced](./Advanced)
+    * [Plex](./Advanced%3A-Plex)
 

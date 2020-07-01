@@ -33,14 +33,11 @@ Medusa is another TV series downloader, but happens to be slightly better at ani
 | Use SABnzbd category (backlog episodes) | medusa                                                |  
 | Use SABnzbd category for anime                    | medusa                                                |  
 | Use SABnzbd category for anime (backlog episodes) | medusa                                                |  
-
-_In the `Torrent Search` tab_
-
-| Setting Name       | Value                                                 |  
-| --------------     | ----------------------------------------------------- |  
-| **Torrent Search** |                                                       |  
-| Search Torrents    | False (For now)                                       |  
-- Press 'Save Changes' at the bottom left
+| **Torrent Search** ||
+| Search torrents | Yes |
+| Send .torrent files to | Transmission |
+| Transmission Host:port | `http://localhost:9091` |
+| Downloaded files location | `/shared/merged/downloads/transmission/medusa` |
 
 **In the `Search Providers` Menu**
 
@@ -69,9 +66,15 @@ _In the `Provider Options` tab_
 | Backlog search mode                                | season packs only        |  
 | Enable fallback | Ticked |
 
+_In the `Configure Jackett Providers` tab_
+
+- Enter each provider configured in Jackett.
+
+
 _In the `Provider Priorities` tab_
 
 - Ensure that the NZBHydra2 provider is ticked and dragged to the top.
+- Ensure all of your Jackett providers are ticked
 - Press 'Save Changes' at the bottom left
 
 **In the `Subtitles Settings` Menu**

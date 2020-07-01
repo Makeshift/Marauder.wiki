@@ -38,6 +38,10 @@
 | URL           | `http://localhost:5076`                           |
 | API Key       | The key you noted down in the NZBHydra section    |
 
+- Press the `+` to add a new indexer
+- Click `Torznab`
+- Enter information from Jackett, repeat for each provider
+
 **In the `Download Client` tab**
 - Press the `+` to add a new download client
 - Click 'SABnzbd'
@@ -49,6 +53,16 @@
 | Port          | 8080                                                  |
 | API Key       | The API key you noted down from the SABnzbd section   |
 | Category      | sonarr                                                |
+
+- Press the `+` to add a new download client
+- Click 'Transmission'
+
+| Setting Name  | Value                                                 |
+|-------------- |-----------------------------------------------------  |
+| Name          | Transmission                                          |
+| Host          | localhost                                             |
+| Port          | 9091                                                  |
+| Directory      | `/shared/merged/downloads/transmission/sonarr`       |
 
 - In the settings for download clients
 

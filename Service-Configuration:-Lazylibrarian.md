@@ -14,6 +14,11 @@ LazyLibrarian is an automatic ebook downloader.
 | SABnzbd Port         | `8080`                                                |  
 | Sabnzbd API key      | The API key you saved from the SABnzbd section        |  
 | Use SABnzbd category | lazylibrarian                                         |  
+| **Torrents** ||
+| (Tick) Use Transmission ||
+| Transmission Host | `localhost` |
+| Transmission Port | `9091` |
+| Download directory | `/shared/merged/downloads/transmission/lazylibrarian` |
 
 **In the `Providers` tab**
 
@@ -23,8 +28,10 @@ LazyLibrarian is an automatic ebook downloader.
 | Name                  | NZBHydra2                                             |  
 | Newznab URL #0        | `http://localhost:5076`                               |  
 | Newznab API #0        | The key you noted down in the NZBHydra section        |  
+| **Torznab Providers** ||
+| Each of the Torznab providers configured in Jackett | You have to press save after each one to get it to give you another box. |
 
-- Make sure you tick the tiny tickbox at the top right of the NZBHydra2 box to enable it.
+- Make sure you tick the tiny tickbox at the top right of the NZBHydra2 box and the Torznab provider boxes to enable them.
 
 **In the `Processing` tab**
 

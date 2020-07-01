@@ -25,7 +25,9 @@
       "Service-Configuration:-Plex.md",
       "Maintenance.md",
       "Backing-Up-and-Moving.md",
-      "Debugging.md"
+      "Debugging.md",
+      "Advanced.md",
+      "Advanced:-Plex.md"
     ]
   },
   "separator": ":-",

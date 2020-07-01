@@ -27,8 +27,11 @@ Mylar is an automatic comic book downloader.
 | Are Mylar/Sabnzbd on separate machines | Ticked                                                |  
 | SABnzbd Download Directory             | `/shared/separate/downloads/sabnzbd/mylar`            |  
 | Enable Completed Download Handling     | Ticked                                                |  
- 
-
+| **Torrents** | |
+| Use Torrents | Ticked |
+| Transmission | Ticked |
+| Transmission Host | `http://localhost:9091` |
+| Transmission Directory | `shared/merged/downloads/transmission/mylar` |
 
 
 **In the `Search providers` tab**
@@ -40,6 +43,9 @@ Mylar is an automatic comic book downloader.
 | Newznab Name   | NZBHydra2                                             |  
 | Newznab Host   | `http://localhost:5076`                               |  
 | Newznab API    | The key you noted down in the NZBHydra section        |  
+| **Torrents**   | Tick the box |
+| Enabled Torznab | Tick |
+| Add a Torznab for each provider in Jackett | |
 
 **In the `Quality & Post Processing` tab**
 

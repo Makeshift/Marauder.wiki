@@ -7,8 +7,8 @@ Services with the ![watch stack](https://github.com/Makeshift/Marauder/blob/mast
 
 - [NZBHydra2](Service-Configuration%3A-Nzbhydra2) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
 - [Sabnzbd](Service-Configuration%3A-Sabnzbd) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
-<!--- [Transmission](Service-Configuration%3A-Transmission) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
-<!--- [Jackett](Service-Configuration%3A-Jackett) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)-->
+- [Transmission](Service-Configuration%3A-Transmission) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
+- [Jackett](Service-Configuration%3A-Jackett) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
 - [Radarr](Service-Configuration%3A-Radarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
 - [Sonarr](Service-Configuration%3A-Sonarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
 - [Traktarr](Service-Configuration%3A-Traktarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
@@ -19,7 +19,7 @@ Services with the ![watch stack](https://github.com/Makeshift/Marauder/blob/mast
 - [Bazarr](Service-Configuration%3A-Bazarr) ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png)
 <!--- [Telegram Bots](Service-Configuration%3A-Telegram-Bots)-->
 - [Plex](Service-Configuration%3A-Plex) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
-<!--- [Advanced Plex Modifications](Service-Configuration%3A-Advanced-Plex-Modifications)-->
+- [Advanced Plex Modifications](Advanced%3A-Plex) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
 <!--- [Tautulli](Service-Configuration%3A-Tautulli) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)
 - [Ombi](Service-Configuration%3A-Ombi) ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png)-->
 
@@ -39,6 +39,8 @@ There's a lot of services included in these stacks. If you need to configure fir
 | lazylibrarian     | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 5299  |  
 | mylar             | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 8090  |  
 | bazarr            | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 6767  |  
+| jackett           | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 9117  |  
+| transmission      | Web UI             | `docker-compose.yml` | ![download stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/download.png) Download | 9091  |  
 | rclone            | Remote Control API | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 5573  |  
 | plex              | Web UI             | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 32400 |  
 | WebTools              | WebTools Plugin for Plex (Optional) **\***             | `plex-compose.yml`   | ![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/watch.png) Watch          | 32400 |  
