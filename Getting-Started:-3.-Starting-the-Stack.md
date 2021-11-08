@@ -21,7 +21,7 @@ The watcher stack `plex-compose.yml` is used to deploy the Plex stack with its o
 
 However, it's still perfectly possible to run both stacks on the same machine, using the same config. I did this to do the initial scanning and prepopulating of databases on a cloud server prior to moving it to my local server.
 
-You can optionally provide a `PLEX_CLAIM` env var in `plex.env` to speed up the process of claiming your server.
+You can optionally provide a `PLEX_CLAIM` env var in `plex.env` to speed up the process of claiming your server. You may have already done this in a previous step.
 
 You can obtain the value [here](https://plex.tv/claim).
 

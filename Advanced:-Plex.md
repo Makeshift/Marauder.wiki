@@ -45,4 +45,4 @@ INSERT INTO tags (tag, tag_type, extra_data) VALUES('Chromecast Ultra', 42, 'sr%
 
 * You can now put the database back where it belongs, `docker-compose -f plex-compose.yml up -d plex`, and assuming you did everything correctly, you'll now be able to optimise for a specific profile:
 
-![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/custom_optimise.png)
+![watch stack](https://github.com/Makeshift/Marauder/blob/master/docs/images/custom_optimise.PNG)

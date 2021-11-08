@@ -14,3 +14,4 @@ The following editors are available:
 |---------  |------------   |-------------------------------------  |------ |
 | radarr    | sqlite-web    | `./runtime_conf/radarr/nzbdrone.db`   | 8082  |
 | sonarr    | sqlite-web    | `./runtime_conf/sonarr/sonarr.db`     | 8083  |
+| plex      | sqlite-web    | `./runtime_conf/plex/Library/Application Support/Plex Media Server/Plug-in Support/Databases/com.plexapp.plugins.library.db` | 8084 |
