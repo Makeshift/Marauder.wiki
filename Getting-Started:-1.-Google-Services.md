@@ -38,9 +38,16 @@ This project will contain all of the service accounts and API access permissions
 -->
 
 ## Downloading Marauder
-```
+```bash
 git clone https://github.com/Makeshift/Marauder.git
 cd Marauder
+```
+
+## Initialising Directories
+As Docker no longer auto-creates mount points, Marauder needs some directories to put data in. These can be created automatically:
+
+```bash
+setup/init-dirs.sh
 ```
 
 ## Configure Google Cloud & Google Admin
