@@ -3,6 +3,10 @@ Unmanic can automatically keep your entire libraries format consistent.
 
 Unmanic's configuration is fairly simple, however, to take advantage of the Rclone Uploader when pointing Unmanic at your entire library, you should use the *Mover* plugin as described below.
 
+### General Config
+
+In Settings -> Workers -> Cache Path, set it to `/shared/caches/unmanic`. This stops Docker from copying between filesystems and increasing disk I/O.
+
 ### Converting only new files
 
 If you wish Unmanic to convert only new files added to your library (prior to upload), you should set:
