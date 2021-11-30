@@ -5,7 +5,7 @@ Unmanic's configuration is fairly simple, however, to take advantage of the Rclo
 
 ### General Config
 
-In Settings -> Workers -> Cache Path, set it to `/shared/caches/unmanic`. This stops Docker from copying between filesystems and increasing disk I/O.
+* Settings -> Workers -> Cache Path, set it to `/shared/caches/unmanic`. This stops Docker from copying between filesystems and increasing disk I/O.
 
 ### Converting only new files
 
@@ -20,7 +20,6 @@ All other settings and plugins are up to you.
 If you wish Unmanic to maintain consistency over your whole library, you should set the following:
 
 * Library path: `/shared/merged/Media`
-* 
 * Plugins -> 'Mover'
 
 | Plugin Setting                                                     | Value                    |
