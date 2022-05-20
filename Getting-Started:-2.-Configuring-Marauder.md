@@ -52,7 +52,7 @@ This is a list of space-separated team drive IDs that you should have noted down
 
 The `.env` file is used to configure the stack itself. If you happen to be using my [Nginx Reverse Proxy Config Generator](https://github.com/Makeshift/docker-generate-nginx-conf) then you can set the `domain` var to generate subdomains and config. The `plex_domain` and `plex_host` vars are used so Plex trusts forwarded requests to that domain.
 
-The rest of the env vars are used to enable/disable services.
+The rest of the env vars are used to enable/disable services or change certain advanced settings, eg switching the [cache mode](https://rclone.org/commands/rclone_mount/#vfs-cache-mode-writes) for Rclone's VFS.
 
 ```bash
 cp .env.template .env
@@ -60,7 +60,9 @@ cp .env.template .env
 
 ## plex.env
 
-The `plex.env` file is used to configure Plex. The only variable here is your `PLEX_CLAIM` token, which can be used to claim the Plex server on initial startup instead of going through the login flow. You can obtain a Plex claim token from [here](https://plex.tv/claim).
+The `plex.env` file is used to configure Plex. You can set the `PLEX_CLAIM` token, which can be used to claim the Plex server on initial startup instead of going through the login flow. You can obtain a Plex claim token from [here](https://plex.tv/claim).
+
+You can also switch the [cache mode](https://rclone.org/commands/rclone_mount/#vfs-cache-mode-writes) for Rclone's VFS here. It defaults to `full`, which may use up more disk space but can help with buffering.
 
 ```bash
 cp plex.env.template plex.env

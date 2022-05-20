@@ -27,6 +27,6 @@ If you wish Unmanic to maintain consistency over your whole library, you should 
 | Destination Directory                                              | `/shared/separate/Media` |
 | Recreate directory structure                                       | (Ticked)                 |
 | Also include library path when re-creating the directory structure | (Unticked)               |
-| Remove source files                                                | (Unticked)               |
+| Remove source files                                                | (Ticked)                 |
 
 The mover plugin ensures that converted media are put back into the proper upload queue, rather than written to the mount directly.

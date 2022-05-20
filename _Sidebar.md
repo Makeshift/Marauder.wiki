@@ -17,7 +17,6 @@
     * [Headphones](./Service-Configuration%3A-Headphones)
     * [Jackett](./Service-Configuration%3A-Jackett)
     * [Transmission](./Service-Configuration%3A-Transmission)
-    * [Unmanic](./Service-Configuration%3A-Unmanic)
   * [Maintenance](./Maintenance)
   * [Backing Up and Moving](./Backing-Up-and-Moving)
   * [Debugging](./Debugging)
